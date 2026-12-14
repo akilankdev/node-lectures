@@ -15,6 +15,8 @@ const file2Path = path.join(folderPath, "file2.txt");
 
 async function runFileTasks() {
   try {
+    //recursive: true create any missing parent folders along the path 
+    // and not throw an error if the target folder already exists
     await fs.mkdir(folderPath, { recursive: true });
     console.log("folder created");
 
